@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Demo Trading Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>📊 DEMO Trading Simulator</h1>
+  <p class="warning">⚠️ This is a DEMO. Prices are simulated. No real money.</p>
+
+  <div class="stats">
+    <div>Balance: $<span id="balance">10000</span></div>
+    <div>Price: $<span id="price">100</span></div>
+    <div>Position: <span id="position">None</span></div>
+    <div>P/L: $<span id="pl">0</span></div>
+  </div>
+
+  <canvas id="chart" width="600" height="300"></canvas>
+
+  <div class="buttons">
+    <button onclick="priceUp()">⬆ Price Up</button>
+    <button onclick="priceDown()">⬇ Price Down</button>
+  </div>
+
+  <div class="buttons">
+    <button class="buy" onclick="buy()">Buy</button>
+    <button class="sell" onclick="sell()">Sell</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
